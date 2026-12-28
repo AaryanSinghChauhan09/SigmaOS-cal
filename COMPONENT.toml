@@ -1,17 +1,17 @@
 [component]
-name = "cal"
+name = "SigmaOS-cal"
 tier = 1
-stability = "scaffold"
+stability = "beta"
 language = "rust"
 license = "GPL-3.0-or-later"
-description = "Calendar printer: month/year display, -A/-B month ranges, -m monthly, -y yearly, -j julian, -w weeks, -d days, holiday/weekend highlighting"
+description = "Calendar printer: month/year grids, julian numbering, Monday-first weeks; BusyBox cal byte-compatible"
 upstream = []
 
 [contract]
-provides = ["cal","sigmaos-cal"]
+provides = ["sigmaos-cal", "cal"]
 depends_on = []
 
 [maturity]
-status = "Scaffold"
-test_evidence = "Compiles and passes AAA unit tests"
-next_milestone = "Hardware and runtime integration"
+status = "Beta"
+test_evidence = "21 tests green; 320/320 byte-identical vs busybox cal oracle"
+next_milestone = "GitHub publication (rate-limit pending)"

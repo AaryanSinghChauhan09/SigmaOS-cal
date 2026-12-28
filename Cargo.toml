@@ -1,23 +1,23 @@
 [package]
-name = "cal"
+name = "sigmaos-cal"
 version = "0.1.0"
 edition = "2021"
 rust-version = "1.75"
 authors = ["SigmaOS Contributors"]
-description = "SigmaOS component: cal"
-repository = "https://github.com/AaryanSinghChauhan09/cal"
+description = "SigmaOS cal component — calendar printer"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-cal"
 license = "GPL-3.0-or-later"
 keywords = ["sigmaos", "os", "systems"]
 categories = ["os"]
 publish = false
 
 [lib]
-name = "cal_lib"
+name = "sigmaos_cal_lib"
 path = "src/lib.rs"
 crate-type = ["rlib"]
 
 [dependencies]
-thiserror = "1.0"
+libc = "0.2"
 log = "0.4"
 
 [dev-dependencies]
@@ -30,3 +30,7 @@ default = []
 opt-level = 3
 lto = true
 codegen-units = 1
+
+[[bin]]
+name = "sigmaos-cal"
+path = "src/main.rs"
