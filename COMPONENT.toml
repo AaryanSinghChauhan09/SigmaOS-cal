@@ -1,0 +1,17 @@
+[component]
+name = "cal"
+tier = 1
+stability = "scaffold"
+language = "rust"
+license = "GPL-3.0-or-later"
+description = "Calendar printer: month/year display, -A/-B month ranges, -m monthly, -y yearly, -j julian, -w weeks, -d days, holiday/weekend highlighting"
+upstream = []
+
+[contract]
+provides = ["cal","sigmaos-cal"]
+depends_on = []
+
+[maturity]
+status = "Scaffold"
+test_evidence = "Compiles and passes AAA unit tests"
+next_milestone = "Hardware and runtime integration"
