@@ -1,4 +1,4 @@
-# SigmaOS-SigmaOS-cal
+# SigmaOS-cal
 
 A calendar printer for SigmaOS — clean-room Rust, byte-compatible
 with BusyBox `cal` output.
