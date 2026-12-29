@@ -1,4 +1,4 @@
-# STATUS — SigmaOS-cal
+# STATUS — SigmaOS-SigmaOS-cal
 
 ## State
 
