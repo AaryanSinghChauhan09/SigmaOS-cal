@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: SigmaOS cal component — calendar printer
- SigmaOS cal component — calendar printer
+ SigmaOS component: SigmaOS cal component — calendar printer
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
