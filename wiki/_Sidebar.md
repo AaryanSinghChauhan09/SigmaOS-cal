@@ -2,6 +2,7 @@
 
 - [Home](Home.md)
 - [cal_Wiki](cal_Wiki.md) — SigmaOS-cal Component Wiki
+- [Development-Plan](Development-Plan.md) — SigmaOS-cal — Development Plan
 
 ## Fleet
 
